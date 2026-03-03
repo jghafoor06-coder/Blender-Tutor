@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+*{
+    font-family: Space Grotesk, sans-serif
+}
+
+.hb:hover{
+    background-color: #F37D16;
+}
